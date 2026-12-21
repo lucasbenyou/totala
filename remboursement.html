@@ -5,7 +5,7 @@
 <body>
 <!-- Pages légales de Totala (18 déc. 2026), générées en 4 langues. Si un abonnement ou un autre achat arrive, mettre à jour les
      articles « Gratuit, avec des étincelles » et « Remboursement », et la confidentialité. -->
-<header><b>Tot<span>ala</span></b><a href="index.html">Retour</a></header>
+<header><b>Tot<span>ala</span></b><a href="../index.html" class="retour" onclick="history.back();return false">Retour</a></header>
 <main>
 <h1>Remboursement</h1>
 <p class="version">Version du 18 décembre 2026</p>
@@ -14,5 +14,6 @@
 <section><h2>Un problème avec un achat ?</h2><p>Étincelles pas arrivées, achat en double : écrivez-nous à <a href="mailto:totalasupport@gmail.com">totalasupport@gmail.com</a>, avec la date de l'achat.</p></section>
 <p class="liens">Voir aussi : <a href="cgu.html">Conditions d'utilisation</a> · <a href="confidentialite.html">Politique de confidentialité</a> · <a href="remboursement.html">Remboursement</a></p>
 </main>
+<script id="retour-js">if(history.length<2){var r=document.querySelector(".retour");if(r)r.remove();}</script>
 </body>
 </html>

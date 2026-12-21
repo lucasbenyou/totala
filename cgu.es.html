@@ -5,7 +5,7 @@
 <body>
 <!-- Pages légales de Totala (18 déc. 2026), générées en 4 langues. Si un abonnement ou un autre achat arrive, mettre à jour les
      articles « Gratuit, avec des étincelles » et « Remboursement », et la confidentialité. -->
-<header><b>Tot<span>ala</span></b><a href="index.es.html">Volver</a></header>
+<header><b>Tot<span>ala</span></b><a href="../index.html" class="retour" onclick="history.back();return false">Volver</a></header>
 <main>
 <h1>Condiciones de uso</h1>
 <p class="version">Versión del 18 de diciembre de 2026</p>
@@ -22,5 +22,6 @@
 <section><h2>10. Ley aplicable</h2><p>Estas condiciones se rigen por la ley del Estado de Israel, sin privar a nadie de las protecciones de la ley de su país, sobre todo en la Unión Europea. En caso de desacuerdo, escríbenos primero: siempre buscamos una solución amistosa. Un consumidor de la Unión Europea también puede acudir gratis a un mediador de consumo, o a los tribunales de su lugar de residencia.</p></section>
 <p class="liens">Ver también : <a href="cgu.es.html">Condiciones de uso</a> · <a href="confidentialite.es.html">Política de privacidad</a> · <a href="remboursement.es.html">Reembolsos</a></p>
 </main>
+<script id="retour-js">if(history.length<2){var r=document.querySelector(".retour");if(r)r.remove();}</script>
 </body>
 </html>
