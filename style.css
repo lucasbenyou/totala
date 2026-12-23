@@ -1,4 +1,4 @@
-/* Pages légales de Totala (dossier legal/) : publiées telles quelles (GitHub Pages) et copiées dans l'appli
+/* Pages légales de Mosaïka (dossier legal/) : publiées telles quelles (GitHub Pages) et copiées dans l'appli
    (scripts/build-app.js). Aucune police ni script extérieurs. Couleurs du logo : « Tot » encre, « ala » jaune. */
 :root { --encre: #1d2640; --doux: #5a6480; --fond: #fbfaf7; --carte: #ffffff; --ligne: #e8e4da; --jaune: #f0b400; --jaune-doux: #fff4cc; }
 * { box-sizing: border-box; }

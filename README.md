@@ -1,5 +1,5 @@
-# Totala
+# Mosaïka
 
-Pages légales de l'application Totala : conditions d'utilisation, politique de confidentialité, remboursement.
+Pages légales de l'application Mosaïka : conditions d'utilisation, politique de confidentialité, remboursement.
 
 Contact : totalasupport@gmail.com
